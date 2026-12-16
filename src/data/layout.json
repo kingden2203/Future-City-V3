@@ -1,0 +1,4210 @@
+{
+ "units": "metres",
+ "up": "Z (Blender) / Y (glTF)",
+ "city": {
+  "x": [
+   -640.0,
+   640.0
+  ],
+  "y": [
+   -400.0,
+   640.0
+  ],
+  "quay_y": -400.0,
+  "water_z": -2.5
+ },
+ "roads": [
+  {
+   "axis": "x",
+   "pos": -300.0,
+   "width": 20.0,
+   "lo": -640.0,
+   "hi": 640.0,
+   "kind": "street"
+  },
+  {
+   "axis": "x",
+   "pos": -100.0,
+   "width": 30.0,
+   "lo": -640.0,
+   "hi": 640.0,
+   "kind": "avenue"
+  },
+  {
+   "axis": "x",
+   "pos": 100.0,
+   "width": 30.0,
+   "lo": -640.0,
+   "hi": 640.0,
+   "kind": "avenue"
+  },
+  {
+   "axis": "x",
+   "pos": 300.0,
+   "width": 20.0,
+   "lo": -640.0,
+   "hi": 640.0,
+   "kind": "street"
+  },
+  {
+   "axis": "x",
+   "pos": 500.0,
+   "width": 20.0,
+   "lo": -640.0,
+   "hi": 640.0,
+   "kind": "street"
+  },
+  {
+   "axis": "y",
+   "pos": -500.0,
+   "width": 20.0,
+   "lo": -400.0,
+   "hi": 640.0,
+   "kind": "street"
+  },
+  {
+   "axis": "y",
+   "pos": -300.0,
+   "width": 20.0,
+   "lo": -400.0,
+   "hi": 640.0,
+   "kind": "street"
+  },
+  {
+   "axis": "y",
+   "pos": -100.0,
+   "width": 30.0,
+   "lo": -400.0,
+   "hi": 640.0,
+   "kind": "avenue"
+  },
+  {
+   "axis": "y",
+   "pos": 100.0,
+   "width": 30.0,
+   "lo": -400.0,
+   "hi": 640.0,
+   "kind": "avenue"
+  },
+  {
+   "axis": "y",
+   "pos": 300.0,
+   "width": 20.0,
+   "lo": -400.0,
+   "hi": 640.0,
+   "kind": "street"
+  },
+  {
+   "axis": "y",
+   "pos": 500.0,
+   "width": 20.0,
+   "lo": -400.0,
+   "hi": 640.0,
+   "kind": "street"
+  }
+ ],
+ "blocks": [
+  {
+   "id": "B0_0",
+   "kind": "waterfront",
+   "center": [
+    -575.0,
+    -355.0
+   ],
+   "size": [
+    130.0,
+    90.0
+   ]
+  },
+  {
+   "id": "B0_1",
+   "kind": "lots",
+   "center": [
+    -575.0,
+    -202.5
+   ],
+   "size": [
+    130.0,
+    175.0
+   ]
+  },
+  {
+   "id": "B0_2",
+   "kind": "lots",
+   "center": [
+    -575.0,
+    0.0
+   ],
+   "size": [
+    130.0,
+    170.0
+   ]
+  },
+  {
+   "id": "B0_3",
+   "kind": "lots",
+   "center": [
+    -575.0,
+    202.5
+   ],
+   "size": [
+    130.0,
+    175.0
+   ]
+  },
+  {
+   "id": "B0_4",
+   "kind": "lots",
+   "center": [
+    -575.0,
+    400.0
+   ],
+   "size": [
+    130.0,
+    180.0
+   ]
+  },
+  {
+   "id": "B0_5",
+   "kind": "lots",
+   "center": [
+    -575.0,
+    575.0
+   ],
+   "size": [
+    130.0,
+    130.0
+   ]
+  },
+  {
+   "id": "B1_0",
+   "kind": "waterfront",
+   "center": [
+    -400.0,
+    -355.0
+   ],
+   "size": [
+    180.0,
+    90.0
+   ]
+  },
+  {
+   "id": "B1_1",
+   "kind": "lots",
+   "center": [
+    -400.0,
+    -202.5
+   ],
+   "size": [
+    180.0,
+    175.0
+   ]
+  },
+  {
+   "id": "B1_2",
+   "kind": "park",
+   "center": [
+    -400.0,
+    0.0
+   ],
+   "size": [
+    180.0,
+    170.0
+   ]
+  },
+  {
+   "id": "B1_3",
+   "kind": "lots",
+   "center": [
+    -400.0,
+    202.5
+   ],
+   "size": [
+    180.0,
+    175.0
+   ]
+  },
+  {
+   "id": "B1_4",
+   "kind": "park",
+   "center": [
+    -400.0,
+    400.0
+   ],
+   "size": [
+    180.0,
+    180.0
+   ]
+  },
+  {
+   "id": "B1_5",
+   "kind": "lots",
+   "center": [
+    -400.0,
+    575.0
+   ],
+   "size": [
+    180.0,
+    130.0
+   ]
+  },
+  {
+   "id": "B2_0",
+   "kind": "waterfront",
+   "center": [
+    -202.5,
+    -355.0
+   ],
+   "size": [
+    175.0,
+    90.0
+   ]
+  },
+  {
+   "id": "B2_1",
+   "kind": "park",
+   "center": [
+    -202.5,
+    -202.5
+   ],
+   "size": [
+    175.0,
+    175.0
+   ]
+  },
+  {
+   "id": "B2_2",
+   "kind": "lots",
+   "center": [
+    -202.5,
+    0.0
+   ],
+   "size": [
+    175.0,
+    170.0
+   ]
+  },
+  {
+   "id": "B2_3",
+   "kind": "lots",
+   "center": [
+    -202.5,
+    202.5
+   ],
+   "size": [
+    175.0,
+    175.0
+   ]
+  },
+  {
+   "id": "B2_4",
+   "kind": "lots",
+   "center": [
+    -202.5,
+    400.0
+   ],
+   "size": [
+    175.0,
+    180.0
+   ]
+  },
+  {
+   "id": "B2_5",
+   "kind": "lots",
+   "center": [
+    -202.5,
+    575.0
+   ],
+   "size": [
+    175.0,
+    130.0
+   ]
+  },
+  {
+   "id": "B3_0",
+   "kind": "waterfront",
+   "center": [
+    0.0,
+    -355.0
+   ],
+   "size": [
+    170.0,
+    90.0
+   ]
+  },
+  {
+   "id": "B3_1",
+   "kind": "axis_park",
+   "center": [
+    0.0,
+    -202.5
+   ],
+   "size": [
+    170.0,
+    175.0
+   ]
+  },
+  {
+   "id": "B3_2",
+   "kind": "landmark",
+   "center": [
+    0.0,
+    0.0
+   ],
+   "size": [
+    170.0,
+    170.0
+   ]
+  },
+  {
+   "id": "B3_3",
+   "kind": "lots",
+   "center": [
+    0.0,
+    202.5
+   ],
+   "size": [
+    170.0,
+    175.0
+   ]
+  },
+  {
+   "id": "B3_4",
+   "kind": "park",
+   "center": [
+    0.0,
+    400.0
+   ],
+   "size": [
+    170.0,
+    180.0
+   ]
+  },
+  {
+   "id": "B3_5",
+   "kind": "lots",
+   "center": [
+    0.0,
+    575.0
+   ],
+   "size": [
+    170.0,
+    130.0
+   ]
+  },
+  {
+   "id": "B4_0",
+   "kind": "waterfront",
+   "center": [
+    202.5,
+    -355.0
+   ],
+   "size": [
+    175.0,
+    90.0
+   ]
+  },
+  {
+   "id": "B4_1",
+   "kind": "park",
+   "center": [
+    202.5,
+    -202.5
+   ],
+   "size": [
+    175.0,
+    175.0
+   ]
+  },
+  {
+   "id": "B4_2",
+   "kind": "lots",
+   "center": [
+    202.5,
+    0.0
+   ],
+   "size": [
+    175.0,
+    170.0
+   ]
+  },
+  {
+   "id": "B4_3",
+   "kind": "lots",
+   "center": [
+    202.5,
+    202.5
+   ],
+   "size": [
+    175.0,
+    175.0
+   ]
+  },
+  {
+   "id": "B4_4",
+   "kind": "lots",
+   "center": [
+    202.5,
+    400.0
+   ],
+   "size": [
+    175.0,
+    180.0
+   ]
+  },
+  {
+   "id": "B4_5",
+   "kind": "lots",
+   "center": [
+    202.5,
+    575.0
+   ],
+   "size": [
+    175.0,
+    130.0
+   ]
+  },
+  {
+   "id": "B5_0",
+   "kind": "waterfront",
+   "center": [
+    400.0,
+    -355.0
+   ],
+   "size": [
+    180.0,
+    90.0
+   ]
+  },
+  {
+   "id": "B5_1",
+   "kind": "lots",
+   "center": [
+    400.0,
+    -202.5
+   ],
+   "size": [
+    180.0,
+    175.0
+   ]
+  },
+  {
+   "id": "B5_2",
+   "kind": "park",
+   "center": [
+    400.0,
+    0.0
+   ],
+   "size": [
+    180.0,
+    170.0
+   ]
+  },
+  {
+   "id": "B5_3",
+   "kind": "lots",
+   "center": [
+    400.0,
+    202.5
+   ],
+   "size": [
+    180.0,
+    175.0
+   ]
+  },
+  {
+   "id": "B5_4",
+   "kind": "park",
+   "center": [
+    400.0,
+    400.0
+   ],
+   "size": [
+    180.0,
+    180.0
+   ]
+  },
+  {
+   "id": "B5_5",
+   "kind": "lots",
+   "center": [
+    400.0,
+    575.0
+   ],
+   "size": [
+    180.0,
+    130.0
+   ]
+  },
+  {
+   "id": "B6_0",
+   "kind": "waterfront",
+   "center": [
+    575.0,
+    -355.0
+   ],
+   "size": [
+    130.0,
+    90.0
+   ]
+  },
+  {
+   "id": "B6_1",
+   "kind": "lots",
+   "center": [
+    575.0,
+    -202.5
+   ],
+   "size": [
+    130.0,
+    175.0
+   ]
+  },
+  {
+   "id": "B6_2",
+   "kind": "lots",
+   "center": [
+    575.0,
+    0.0
+   ],
+   "size": [
+    130.0,
+    170.0
+   ]
+  },
+  {
+   "id": "B6_3",
+   "kind": "lots",
+   "center": [
+    575.0,
+    202.5
+   ],
+   "size": [
+    130.0,
+    175.0
+   ]
+  },
+  {
+   "id": "B6_4",
+   "kind": "lots",
+   "center": [
+    575.0,
+    400.0
+   ],
+   "size": [
+    130.0,
+    180.0
+   ]
+  },
+  {
+   "id": "B6_5",
+   "kind": "lots",
+   "center": [
+    575.0,
+    575.0
+   ],
+   "size": [
+    130.0,
+    130.0
+   ]
+  }
+ ],
+ "lots": [
+  {
+   "id": "L0_0_00",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "waterfront_culture_hotel",
+   "center": [
+    -604.5,
+    -359.5
+   ],
+   "size": [
+    51.0,
+    21.0
+   ]
+  },
+  {
+   "id": "L0_0_01",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "waterfront_culture_hotel",
+   "center": [
+    -604.5,
+    -330.5
+   ],
+   "size": [
+    51.0,
+    21.0
+   ]
+  },
+  {
+   "id": "L0_0_10",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "waterfront_culture_hotel",
+   "center": [
+    -545.5,
+    -359.5
+   ],
+   "size": [
+    51.0,
+    21.0
+   ]
+  },
+  {
+   "id": "L0_0_11",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "waterfront_culture_hotel",
+   "center": [
+    -545.5,
+    -330.5
+   ],
+   "size": [
+    51.0,
+    21.0
+   ]
+  },
+  {
+   "id": "L0_1_00",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -604.5,
+    -243.25
+   ],
+   "size": [
+    51.0,
+    73.5
+   ]
+  },
+  {
+   "id": "L0_1_01",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -604.5,
+    -161.75
+   ],
+   "size": [
+    51.0,
+    73.5
+   ]
+  },
+  {
+   "id": "L0_1_10",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -545.5,
+    -243.25
+   ],
+   "size": [
+    51.0,
+    73.5
+   ]
+  },
+  {
+   "id": "L0_1_11",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -545.5,
+    -161.75
+   ],
+   "size": [
+    51.0,
+    73.5
+   ]
+  },
+  {
+   "id": "L0_2_00",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -604.5,
+    -39.5
+   ],
+   "size": [
+    51.0,
+    71.0
+   ]
+  },
+  {
+   "id": "L0_2_01",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -604.5,
+    39.5
+   ],
+   "size": [
+    51.0,
+    71.0
+   ]
+  },
+  {
+   "id": "L0_2_10",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -545.5,
+    -39.5
+   ],
+   "size": [
+    51.0,
+    71.0
+   ]
+  },
+  {
+   "id": "L0_2_11",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -545.5,
+    39.5
+   ],
+   "size": [
+    51.0,
+    71.0
+   ]
+  },
+  {
+   "id": "L0_3_00",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -604.5,
+    161.75
+   ],
+   "size": [
+    51.0,
+    73.5
+   ]
+  },
+  {
+   "id": "L0_3_01",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -604.5,
+    243.25
+   ],
+   "size": [
+    51.0,
+    73.5
+   ]
+  },
+  {
+   "id": "L0_3_10",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -545.5,
+    161.75
+   ],
+   "size": [
+    51.0,
+    73.5
+   ]
+  },
+  {
+   "id": "L0_3_11",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -545.5,
+    243.25
+   ],
+   "size": [
+    51.0,
+    73.5
+   ]
+  },
+  {
+   "id": "L0_4_00",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -604.5,
+    358.0
+   ],
+   "size": [
+    51.0,
+    76.0
+   ]
+  },
+  {
+   "id": "L0_4_01",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -604.5,
+    442.0
+   ],
+   "size": [
+    51.0,
+    76.0
+   ]
+  },
+  {
+   "id": "L0_4_10",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -545.5,
+    358.0
+   ],
+   "size": [
+    51.0,
+    76.0
+   ]
+  },
+  {
+   "id": "L0_4_11",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -545.5,
+    442.0
+   ],
+   "size": [
+    51.0,
+    76.0
+   ]
+  },
+  {
+   "id": "L0_5_00",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -604.5,
+    545.5
+   ],
+   "size": [
+    51.0,
+    51.0
+   ]
+  },
+  {
+   "id": "L0_5_01",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -604.5,
+    604.5
+   ],
+   "size": [
+    51.0,
+    51.0
+   ]
+  },
+  {
+   "id": "L0_5_10",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -545.5,
+    545.5
+   ],
+   "size": [
+    51.0,
+    51.0
+   ]
+  },
+  {
+   "id": "L0_5_11",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -545.5,
+    604.5
+   ],
+   "size": [
+    51.0,
+    51.0
+   ]
+  },
+  {
+   "id": "L1_0_00",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "waterfront_culture_hotel",
+   "center": [
+    -442.0,
+    -359.5
+   ],
+   "size": [
+    76.0,
+    21.0
+   ]
+  },
+  {
+   "id": "L1_0_01",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "waterfront_culture_hotel",
+   "center": [
+    -442.0,
+    -330.5
+   ],
+   "size": [
+    76.0,
+    21.0
+   ]
+  },
+  {
+   "id": "L1_0_10",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "waterfront_culture_hotel",
+   "center": [
+    -358.0,
+    -359.5
+   ],
+   "size": [
+    76.0,
+    21.0
+   ]
+  },
+  {
+   "id": "L1_0_11",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "waterfront_culture_hotel",
+   "center": [
+    -358.0,
+    -330.5
+   ],
+   "size": [
+    76.0,
+    21.0
+   ]
+  },
+  {
+   "id": "L1_1_00",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -442.0,
+    -243.25
+   ],
+   "size": [
+    76.0,
+    73.5
+   ]
+  },
+  {
+   "id": "L1_1_01",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "tower_or_commercial",
+   "center": [
+    -442.0,
+    -161.75
+   ],
+   "size": [
+    76.0,
+    73.5
+   ]
+  },
+  {
+   "id": "L1_1_10",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "tower_or_commercial",
+   "center": [
+    -358.0,
+    -243.25
+   ],
+   "size": [
+    76.0,
+    73.5
+   ]
+  },
+  {
+   "id": "L1_1_11",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "tower_or_commercial",
+   "center": [
+    -358.0,
+    -161.75
+   ],
+   "size": [
+    76.0,
+    73.5
+   ]
+  },
+  {
+   "id": "P1_2",
+   "kind": "park",
+   "center": [
+    -400.0,
+    0.0
+   ],
+   "size": [
+    168.0,
+    158.0
+   ]
+  },
+  {
+   "id": "L1_3_00",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "tower_or_commercial",
+   "center": [
+    -442.0,
+    161.75
+   ],
+   "size": [
+    76.0,
+    73.5
+   ]
+  },
+  {
+   "id": "L1_3_01",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -442.0,
+    243.25
+   ],
+   "size": [
+    76.0,
+    73.5
+   ]
+  },
+  {
+   "id": "L1_3_10",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "tower_or_commercial",
+   "center": [
+    -358.0,
+    161.75
+   ],
+   "size": [
+    76.0,
+    73.5
+   ]
+  },
+  {
+   "id": "L1_3_11",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "tower_or_commercial",
+   "center": [
+    -358.0,
+    243.25
+   ],
+   "size": [
+    76.0,
+    73.5
+   ]
+  },
+  {
+   "id": "P1_4",
+   "kind": "park",
+   "center": [
+    -400.0,
+    400.0
+   ],
+   "size": [
+    168.0,
+    168.0
+   ]
+  },
+  {
+   "id": "L1_5_00",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -442.0,
+    545.5
+   ],
+   "size": [
+    76.0,
+    51.0
+   ]
+  },
+  {
+   "id": "L1_5_01",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -442.0,
+    604.5
+   ],
+   "size": [
+    76.0,
+    51.0
+   ]
+  },
+  {
+   "id": "L1_5_10",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -358.0,
+    545.5
+   ],
+   "size": [
+    76.0,
+    51.0
+   ]
+  },
+  {
+   "id": "L1_5_11",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -358.0,
+    604.5
+   ],
+   "size": [
+    76.0,
+    51.0
+   ]
+  },
+  {
+   "id": "L2_0_00",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "waterfront_culture_hotel",
+   "center": [
+    -243.25,
+    -359.5
+   ],
+   "size": [
+    73.5,
+    21.0
+   ]
+  },
+  {
+   "id": "L2_0_01",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "waterfront_culture_hotel",
+   "center": [
+    -243.25,
+    -330.5
+   ],
+   "size": [
+    73.5,
+    21.0
+   ]
+  },
+  {
+   "id": "L2_0_10",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "waterfront_culture_hotel",
+   "center": [
+    -161.75,
+    -359.5
+   ],
+   "size": [
+    73.5,
+    21.0
+   ]
+  },
+  {
+   "id": "L2_0_11",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "waterfront_culture_hotel",
+   "center": [
+    -161.75,
+    -330.5
+   ],
+   "size": [
+    73.5,
+    21.0
+   ]
+  },
+  {
+   "id": "P2_1",
+   "kind": "park",
+   "center": [
+    -202.5,
+    -202.5
+   ],
+   "size": [
+    163.0,
+    163.0
+   ]
+  },
+  {
+   "id": "L2_2_00",
+   "kind": "building_lot",
+   "district": "core",
+   "suggested": "skyscraper",
+   "center": [
+    -243.25,
+    -39.5
+   ],
+   "size": [
+    73.5,
+    71.0
+   ]
+  },
+  {
+   "id": "L2_2_01",
+   "kind": "building_lot",
+   "district": "core",
+   "suggested": "skyscraper",
+   "center": [
+    -243.25,
+    39.5
+   ],
+   "size": [
+    73.5,
+    71.0
+   ]
+  },
+  {
+   "id": "L2_2_10",
+   "kind": "building_lot",
+   "district": "core",
+   "suggested": "skyscraper",
+   "center": [
+    -161.75,
+    -39.5
+   ],
+   "size": [
+    73.5,
+    71.0
+   ]
+  },
+  {
+   "id": "L2_2_11",
+   "kind": "building_lot",
+   "district": "core",
+   "suggested": "skyscraper",
+   "center": [
+    -161.75,
+    39.5
+   ],
+   "size": [
+    73.5,
+    71.0
+   ]
+  },
+  {
+   "id": "L2_3_00",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "tower_or_commercial",
+   "center": [
+    -243.25,
+    161.75
+   ],
+   "size": [
+    73.5,
+    73.5
+   ]
+  },
+  {
+   "id": "L2_3_01",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "tower_or_commercial",
+   "center": [
+    -243.25,
+    243.25
+   ],
+   "size": [
+    73.5,
+    73.5
+   ]
+  },
+  {
+   "id": "L2_3_10",
+   "kind": "building_lot",
+   "district": "core",
+   "suggested": "skyscraper",
+   "center": [
+    -161.75,
+    161.75
+   ],
+   "size": [
+    73.5,
+    73.5
+   ]
+  },
+  {
+   "id": "L2_3_11",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "tower_or_commercial",
+   "center": [
+    -161.75,
+    243.25
+   ],
+   "size": [
+    73.5,
+    73.5
+   ]
+  },
+  {
+   "id": "L2_4_00",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "tower_or_commercial",
+   "center": [
+    -243.25,
+    358.0
+   ],
+   "size": [
+    73.5,
+    76.0
+   ]
+  },
+  {
+   "id": "L2_4_01",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -243.25,
+    442.0
+   ],
+   "size": [
+    73.5,
+    76.0
+   ]
+  },
+  {
+   "id": "L2_4_10",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "tower_or_commercial",
+   "center": [
+    -161.75,
+    358.0
+   ],
+   "size": [
+    73.5,
+    76.0
+   ]
+  },
+  {
+   "id": "L2_4_11",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "tower_or_commercial",
+   "center": [
+    -161.75,
+    442.0
+   ],
+   "size": [
+    73.5,
+    76.0
+   ]
+  },
+  {
+   "id": "L2_5_00",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -243.25,
+    545.5
+   ],
+   "size": [
+    73.5,
+    51.0
+   ]
+  },
+  {
+   "id": "L2_5_01",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -243.25,
+    604.5
+   ],
+   "size": [
+    73.5,
+    51.0
+   ]
+  },
+  {
+   "id": "L2_5_10",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -161.75,
+    545.5
+   ],
+   "size": [
+    73.5,
+    51.0
+   ]
+  },
+  {
+   "id": "L2_5_11",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -161.75,
+    604.5
+   ],
+   "size": [
+    73.5,
+    51.0
+   ]
+  },
+  {
+   "id": "L3_0_00",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "waterfront_culture_hotel",
+   "center": [
+    -39.5,
+    -359.5
+   ],
+   "size": [
+    71.0,
+    21.0
+   ]
+  },
+  {
+   "id": "L3_0_01",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "waterfront_culture_hotel",
+   "center": [
+    -39.5,
+    -330.5
+   ],
+   "size": [
+    71.0,
+    21.0
+   ]
+  },
+  {
+   "id": "L3_0_10",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "waterfront_culture_hotel",
+   "center": [
+    39.5,
+    -359.5
+   ],
+   "size": [
+    71.0,
+    21.0
+   ]
+  },
+  {
+   "id": "L3_0_11",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "waterfront_culture_hotel",
+   "center": [
+    39.5,
+    -330.5
+   ],
+   "size": [
+    71.0,
+    21.0
+   ]
+  },
+  {
+   "id": "P3_1",
+   "kind": "axis_park",
+   "center": [
+    0.0,
+    -202.5
+   ],
+   "size": [
+    158.0,
+    163.0
+   ]
+  },
+  {
+   "id": "L3_3_00",
+   "kind": "building_lot",
+   "district": "core",
+   "suggested": "skyscraper",
+   "center": [
+    -39.5,
+    161.75
+   ],
+   "size": [
+    71.0,
+    73.5
+   ]
+  },
+  {
+   "id": "L3_3_01",
+   "kind": "building_lot",
+   "district": "core",
+   "suggested": "skyscraper",
+   "center": [
+    -39.5,
+    243.25
+   ],
+   "size": [
+    71.0,
+    73.5
+   ]
+  },
+  {
+   "id": "L3_3_10",
+   "kind": "building_lot",
+   "district": "core",
+   "suggested": "skyscraper",
+   "center": [
+    39.5,
+    161.75
+   ],
+   "size": [
+    71.0,
+    73.5
+   ]
+  },
+  {
+   "id": "L3_3_11",
+   "kind": "building_lot",
+   "district": "core",
+   "suggested": "skyscraper",
+   "center": [
+    39.5,
+    243.25
+   ],
+   "size": [
+    71.0,
+    73.5
+   ]
+  },
+  {
+   "id": "P3_4",
+   "kind": "park",
+   "center": [
+    0.0,
+    400.0
+   ],
+   "size": [
+    158.0,
+    168.0
+   ]
+  },
+  {
+   "id": "L3_5_00",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -39.5,
+    545.5
+   ],
+   "size": [
+    71.0,
+    51.0
+   ]
+  },
+  {
+   "id": "L3_5_01",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    -39.5,
+    604.5
+   ],
+   "size": [
+    71.0,
+    51.0
+   ]
+  },
+  {
+   "id": "L3_5_10",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    39.5,
+    545.5
+   ],
+   "size": [
+    71.0,
+    51.0
+   ]
+  },
+  {
+   "id": "L3_5_11",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    39.5,
+    604.5
+   ],
+   "size": [
+    71.0,
+    51.0
+   ]
+  },
+  {
+   "id": "L4_0_00",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "waterfront_culture_hotel",
+   "center": [
+    161.75,
+    -359.5
+   ],
+   "size": [
+    73.5,
+    21.0
+   ]
+  },
+  {
+   "id": "L4_0_01",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "waterfront_culture_hotel",
+   "center": [
+    161.75,
+    -330.5
+   ],
+   "size": [
+    73.5,
+    21.0
+   ]
+  },
+  {
+   "id": "L4_0_10",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "waterfront_culture_hotel",
+   "center": [
+    243.25,
+    -359.5
+   ],
+   "size": [
+    73.5,
+    21.0
+   ]
+  },
+  {
+   "id": "L4_0_11",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "waterfront_culture_hotel",
+   "center": [
+    243.25,
+    -330.5
+   ],
+   "size": [
+    73.5,
+    21.0
+   ]
+  },
+  {
+   "id": "P4_1",
+   "kind": "park",
+   "center": [
+    202.5,
+    -202.5
+   ],
+   "size": [
+    163.0,
+    163.0
+   ]
+  },
+  {
+   "id": "L4_2_00",
+   "kind": "building_lot",
+   "district": "core",
+   "suggested": "skyscraper",
+   "center": [
+    161.75,
+    -39.5
+   ],
+   "size": [
+    73.5,
+    71.0
+   ]
+  },
+  {
+   "id": "L4_2_01",
+   "kind": "building_lot",
+   "district": "core",
+   "suggested": "skyscraper",
+   "center": [
+    161.75,
+    39.5
+   ],
+   "size": [
+    73.5,
+    71.0
+   ]
+  },
+  {
+   "id": "L4_2_10",
+   "kind": "building_lot",
+   "district": "core",
+   "suggested": "skyscraper",
+   "center": [
+    243.25,
+    -39.5
+   ],
+   "size": [
+    73.5,
+    71.0
+   ]
+  },
+  {
+   "id": "L4_2_11",
+   "kind": "building_lot",
+   "district": "core",
+   "suggested": "skyscraper",
+   "center": [
+    243.25,
+    39.5
+   ],
+   "size": [
+    73.5,
+    71.0
+   ]
+  },
+  {
+   "id": "L4_3_00",
+   "kind": "building_lot",
+   "district": "core",
+   "suggested": "skyscraper",
+   "center": [
+    161.75,
+    161.75
+   ],
+   "size": [
+    73.5,
+    73.5
+   ]
+  },
+  {
+   "id": "L4_3_01",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "tower_or_commercial",
+   "center": [
+    161.75,
+    243.25
+   ],
+   "size": [
+    73.5,
+    73.5
+   ]
+  },
+  {
+   "id": "L4_3_10",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "tower_or_commercial",
+   "center": [
+    243.25,
+    161.75
+   ],
+   "size": [
+    73.5,
+    73.5
+   ]
+  },
+  {
+   "id": "L4_3_11",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "tower_or_commercial",
+   "center": [
+    243.25,
+    243.25
+   ],
+   "size": [
+    73.5,
+    73.5
+   ]
+  },
+  {
+   "id": "L4_4_00",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "tower_or_commercial",
+   "center": [
+    161.75,
+    358.0
+   ],
+   "size": [
+    73.5,
+    76.0
+   ]
+  },
+  {
+   "id": "L4_4_01",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "tower_or_commercial",
+   "center": [
+    161.75,
+    442.0
+   ],
+   "size": [
+    73.5,
+    76.0
+   ]
+  },
+  {
+   "id": "L4_4_10",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "tower_or_commercial",
+   "center": [
+    243.25,
+    358.0
+   ],
+   "size": [
+    73.5,
+    76.0
+   ]
+  },
+  {
+   "id": "L4_4_11",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    243.25,
+    442.0
+   ],
+   "size": [
+    73.5,
+    76.0
+   ]
+  },
+  {
+   "id": "L4_5_00",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    161.75,
+    545.5
+   ],
+   "size": [
+    73.5,
+    51.0
+   ]
+  },
+  {
+   "id": "L4_5_01",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    161.75,
+    604.5
+   ],
+   "size": [
+    73.5,
+    51.0
+   ]
+  },
+  {
+   "id": "L4_5_10",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    243.25,
+    545.5
+   ],
+   "size": [
+    73.5,
+    51.0
+   ]
+  },
+  {
+   "id": "L4_5_11",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    243.25,
+    604.5
+   ],
+   "size": [
+    73.5,
+    51.0
+   ]
+  },
+  {
+   "id": "L5_0_00",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "waterfront_culture_hotel",
+   "center": [
+    358.0,
+    -359.5
+   ],
+   "size": [
+    76.0,
+    21.0
+   ]
+  },
+  {
+   "id": "L5_0_01",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "waterfront_culture_hotel",
+   "center": [
+    358.0,
+    -330.5
+   ],
+   "size": [
+    76.0,
+    21.0
+   ]
+  },
+  {
+   "id": "L5_0_10",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "waterfront_culture_hotel",
+   "center": [
+    442.0,
+    -359.5
+   ],
+   "size": [
+    76.0,
+    21.0
+   ]
+  },
+  {
+   "id": "L5_0_11",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "waterfront_culture_hotel",
+   "center": [
+    442.0,
+    -330.5
+   ],
+   "size": [
+    76.0,
+    21.0
+   ]
+  },
+  {
+   "id": "L5_1_00",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "tower_or_commercial",
+   "center": [
+    358.0,
+    -243.25
+   ],
+   "size": [
+    76.0,
+    73.5
+   ]
+  },
+  {
+   "id": "L5_1_01",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "tower_or_commercial",
+   "center": [
+    358.0,
+    -161.75
+   ],
+   "size": [
+    76.0,
+    73.5
+   ]
+  },
+  {
+   "id": "L5_1_10",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    442.0,
+    -243.25
+   ],
+   "size": [
+    76.0,
+    73.5
+   ]
+  },
+  {
+   "id": "L5_1_11",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "tower_or_commercial",
+   "center": [
+    442.0,
+    -161.75
+   ],
+   "size": [
+    76.0,
+    73.5
+   ]
+  },
+  {
+   "id": "P5_2",
+   "kind": "park",
+   "center": [
+    400.0,
+    0.0
+   ],
+   "size": [
+    168.0,
+    158.0
+   ]
+  },
+  {
+   "id": "L5_3_00",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "tower_or_commercial",
+   "center": [
+    358.0,
+    161.75
+   ],
+   "size": [
+    76.0,
+    73.5
+   ]
+  },
+  {
+   "id": "L5_3_01",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "tower_or_commercial",
+   "center": [
+    358.0,
+    243.25
+   ],
+   "size": [
+    76.0,
+    73.5
+   ]
+  },
+  {
+   "id": "L5_3_10",
+   "kind": "building_lot",
+   "district": "mid",
+   "suggested": "tower_or_commercial",
+   "center": [
+    442.0,
+    161.75
+   ],
+   "size": [
+    76.0,
+    73.5
+   ]
+  },
+  {
+   "id": "L5_3_11",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    442.0,
+    243.25
+   ],
+   "size": [
+    76.0,
+    73.5
+   ]
+  },
+  {
+   "id": "P5_4",
+   "kind": "park",
+   "center": [
+    400.0,
+    400.0
+   ],
+   "size": [
+    168.0,
+    168.0
+   ]
+  },
+  {
+   "id": "L5_5_00",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    358.0,
+    545.5
+   ],
+   "size": [
+    76.0,
+    51.0
+   ]
+  },
+  {
+   "id": "L5_5_01",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    358.0,
+    604.5
+   ],
+   "size": [
+    76.0,
+    51.0
+   ]
+  },
+  {
+   "id": "L5_5_10",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    442.0,
+    545.5
+   ],
+   "size": [
+    76.0,
+    51.0
+   ]
+  },
+  {
+   "id": "L5_5_11",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    442.0,
+    604.5
+   ],
+   "size": [
+    76.0,
+    51.0
+   ]
+  },
+  {
+   "id": "L6_0_00",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "waterfront_culture_hotel",
+   "center": [
+    545.5,
+    -359.5
+   ],
+   "size": [
+    51.0,
+    21.0
+   ]
+  },
+  {
+   "id": "L6_0_01",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "waterfront_culture_hotel",
+   "center": [
+    545.5,
+    -330.5
+   ],
+   "size": [
+    51.0,
+    21.0
+   ]
+  },
+  {
+   "id": "L6_0_10",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "waterfront_culture_hotel",
+   "center": [
+    604.5,
+    -359.5
+   ],
+   "size": [
+    51.0,
+    21.0
+   ]
+  },
+  {
+   "id": "L6_0_11",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "waterfront_culture_hotel",
+   "center": [
+    604.5,
+    -330.5
+   ],
+   "size": [
+    51.0,
+    21.0
+   ]
+  },
+  {
+   "id": "L6_1_00",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    545.5,
+    -243.25
+   ],
+   "size": [
+    51.0,
+    73.5
+   ]
+  },
+  {
+   "id": "L6_1_01",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    545.5,
+    -161.75
+   ],
+   "size": [
+    51.0,
+    73.5
+   ]
+  },
+  {
+   "id": "L6_1_10",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    604.5,
+    -243.25
+   ],
+   "size": [
+    51.0,
+    73.5
+   ]
+  },
+  {
+   "id": "L6_1_11",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    604.5,
+    -161.75
+   ],
+   "size": [
+    51.0,
+    73.5
+   ]
+  },
+  {
+   "id": "L6_2_00",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    545.5,
+    -39.5
+   ],
+   "size": [
+    51.0,
+    71.0
+   ]
+  },
+  {
+   "id": "L6_2_01",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    545.5,
+    39.5
+   ],
+   "size": [
+    51.0,
+    71.0
+   ]
+  },
+  {
+   "id": "L6_2_10",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    604.5,
+    -39.5
+   ],
+   "size": [
+    51.0,
+    71.0
+   ]
+  },
+  {
+   "id": "L6_2_11",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    604.5,
+    39.5
+   ],
+   "size": [
+    51.0,
+    71.0
+   ]
+  },
+  {
+   "id": "L6_3_00",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    545.5,
+    161.75
+   ],
+   "size": [
+    51.0,
+    73.5
+   ]
+  },
+  {
+   "id": "L6_3_01",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    545.5,
+    243.25
+   ],
+   "size": [
+    51.0,
+    73.5
+   ]
+  },
+  {
+   "id": "L6_3_10",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    604.5,
+    161.75
+   ],
+   "size": [
+    51.0,
+    73.5
+   ]
+  },
+  {
+   "id": "L6_3_11",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    604.5,
+    243.25
+   ],
+   "size": [
+    51.0,
+    73.5
+   ]
+  },
+  {
+   "id": "L6_4_00",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    545.5,
+    358.0
+   ],
+   "size": [
+    51.0,
+    76.0
+   ]
+  },
+  {
+   "id": "L6_4_01",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    545.5,
+    442.0
+   ],
+   "size": [
+    51.0,
+    76.0
+   ]
+  },
+  {
+   "id": "L6_4_10",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    604.5,
+    358.0
+   ],
+   "size": [
+    51.0,
+    76.0
+   ]
+  },
+  {
+   "id": "L6_4_11",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    604.5,
+    442.0
+   ],
+   "size": [
+    51.0,
+    76.0
+   ]
+  },
+  {
+   "id": "L6_5_00",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    545.5,
+    545.5
+   ],
+   "size": [
+    51.0,
+    51.0
+   ]
+  },
+  {
+   "id": "L6_5_01",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    545.5,
+    604.5
+   ],
+   "size": [
+    51.0,
+    51.0
+   ]
+  },
+  {
+   "id": "L6_5_10",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    604.5,
+    545.5
+   ],
+   "size": [
+    51.0,
+    51.0
+   ]
+  },
+  {
+   "id": "L6_5_11",
+   "kind": "building_lot",
+   "district": "edge",
+   "suggested": "residential_lowrise",
+   "center": [
+    604.5,
+    604.5
+   ],
+   "size": [
+    51.0,
+    51.0
+   ]
+  }
+ ],
+ "landmark": {
+  "name": "Central Tower",
+  "x": 0,
+  "y": 0
+ },
+ "counts": {
+  "roads": 11,
+  "blocks": 42,
+  "lots": 140,
+  "stop_lines": 120
+ },
+ "building_lots": [
+  {
+   "id": "B0_0_00",
+   "center": [
+    -575.0,
+    -345.0
+   ],
+   "size": [
+    118.0,
+    58.0
+   ],
+   "district": "waterfront"
+  },
+  {
+   "id": "B0_1_00",
+   "center": [
+    -575.0,
+    -243.2
+   ],
+   "size": [
+    118.0,
+    81.5
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B0_1_01",
+   "center": [
+    -575.0,
+    -161.8
+   ],
+   "size": [
+    118.0,
+    81.5
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B0_2_00",
+   "center": [
+    -575.0,
+    -39.5
+   ],
+   "size": [
+    118.0,
+    79.0
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B0_2_01",
+   "center": [
+    -575.0,
+    39.5
+   ],
+   "size": [
+    118.0,
+    79.0
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B0_3_00",
+   "center": [
+    -575.0,
+    161.8
+   ],
+   "size": [
+    118.0,
+    81.5
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B0_3_01",
+   "center": [
+    -575.0,
+    243.2
+   ],
+   "size": [
+    118.0,
+    81.5
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B0_4_00",
+   "center": [
+    -575.0,
+    358.0
+   ],
+   "size": [
+    118.0,
+    84.0
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B0_4_01",
+   "center": [
+    -575.0,
+    442.0
+   ],
+   "size": [
+    118.0,
+    84.0
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B0_5_00",
+   "center": [
+    -575.0,
+    575.0
+   ],
+   "size": [
+    118.0,
+    118.0
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B1_0_00",
+   "center": [
+    -442.0,
+    -345.0
+   ],
+   "size": [
+    84.0,
+    58.0
+   ],
+   "district": "waterfront"
+  },
+  {
+   "id": "B1_0_10",
+   "center": [
+    -358.0,
+    -345.0
+   ],
+   "size": [
+    84.0,
+    58.0
+   ],
+   "district": "waterfront"
+  },
+  {
+   "id": "B1_1_00",
+   "center": [
+    -442.0,
+    -243.2
+   ],
+   "size": [
+    84.0,
+    81.5
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B1_1_01",
+   "center": [
+    -442.0,
+    -161.8
+   ],
+   "size": [
+    84.0,
+    81.5
+   ],
+   "district": "mid"
+  },
+  {
+   "id": "B1_1_10",
+   "center": [
+    -358.0,
+    -243.2
+   ],
+   "size": [
+    84.0,
+    81.5
+   ],
+   "district": "mid"
+  },
+  {
+   "id": "B1_1_11",
+   "center": [
+    -358.0,
+    -161.8
+   ],
+   "size": [
+    84.0,
+    81.5
+   ],
+   "district": "mid"
+  },
+  {
+   "id": "B1_3_00",
+   "center": [
+    -442.0,
+    161.8
+   ],
+   "size": [
+    84.0,
+    81.5
+   ],
+   "district": "mid"
+  },
+  {
+   "id": "B1_3_01",
+   "center": [
+    -442.0,
+    243.2
+   ],
+   "size": [
+    84.0,
+    81.5
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B1_3_10",
+   "center": [
+    -358.0,
+    161.8
+   ],
+   "size": [
+    84.0,
+    81.5
+   ],
+   "district": "mid"
+  },
+  {
+   "id": "B1_3_11",
+   "center": [
+    -358.0,
+    243.2
+   ],
+   "size": [
+    84.0,
+    81.5
+   ],
+   "district": "mid"
+  },
+  {
+   "id": "B1_5_00",
+   "center": [
+    -442.0,
+    575.0
+   ],
+   "size": [
+    84.0,
+    118.0
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B1_5_10",
+   "center": [
+    -358.0,
+    575.0
+   ],
+   "size": [
+    84.0,
+    118.0
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B2_0_00",
+   "center": [
+    -243.2,
+    -345.0
+   ],
+   "size": [
+    81.5,
+    58.0
+   ],
+   "district": "waterfront"
+  },
+  {
+   "id": "B2_0_10",
+   "center": [
+    -161.8,
+    -345.0
+   ],
+   "size": [
+    81.5,
+    58.0
+   ],
+   "district": "waterfront"
+  },
+  {
+   "id": "B2_2_00",
+   "center": [
+    -243.2,
+    -39.5
+   ],
+   "size": [
+    81.5,
+    79.0
+   ],
+   "district": "core"
+  },
+  {
+   "id": "B2_2_01",
+   "center": [
+    -243.2,
+    39.5
+   ],
+   "size": [
+    81.5,
+    79.0
+   ],
+   "district": "core"
+  },
+  {
+   "id": "B2_2_10",
+   "center": [
+    -161.8,
+    -39.5
+   ],
+   "size": [
+    81.5,
+    79.0
+   ],
+   "district": "core"
+  },
+  {
+   "id": "B2_2_11",
+   "center": [
+    -161.8,
+    39.5
+   ],
+   "size": [
+    81.5,
+    79.0
+   ],
+   "district": "core"
+  },
+  {
+   "id": "B2_3_00",
+   "center": [
+    -243.2,
+    161.8
+   ],
+   "size": [
+    81.5,
+    81.5
+   ],
+   "district": "mid"
+  },
+  {
+   "id": "B2_3_01",
+   "center": [
+    -243.2,
+    243.2
+   ],
+   "size": [
+    81.5,
+    81.5
+   ],
+   "district": "mid"
+  },
+  {
+   "id": "B2_3_10",
+   "center": [
+    -161.8,
+    161.8
+   ],
+   "size": [
+    81.5,
+    81.5
+   ],
+   "district": "core"
+  },
+  {
+   "id": "B2_3_11",
+   "center": [
+    -161.8,
+    243.2
+   ],
+   "size": [
+    81.5,
+    81.5
+   ],
+   "district": "mid"
+  },
+  {
+   "id": "B2_4_00",
+   "center": [
+    -243.2,
+    358.0
+   ],
+   "size": [
+    81.5,
+    84.0
+   ],
+   "district": "mid"
+  },
+  {
+   "id": "B2_4_01",
+   "center": [
+    -243.2,
+    442.0
+   ],
+   "size": [
+    81.5,
+    84.0
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B2_4_10",
+   "center": [
+    -161.8,
+    358.0
+   ],
+   "size": [
+    81.5,
+    84.0
+   ],
+   "district": "mid"
+  },
+  {
+   "id": "B2_4_11",
+   "center": [
+    -161.8,
+    442.0
+   ],
+   "size": [
+    81.5,
+    84.0
+   ],
+   "district": "mid"
+  },
+  {
+   "id": "B2_5_00",
+   "center": [
+    -243.2,
+    575.0
+   ],
+   "size": [
+    81.5,
+    118.0
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B2_5_10",
+   "center": [
+    -161.8,
+    575.0
+   ],
+   "size": [
+    81.5,
+    118.0
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B3_0_00",
+   "center": [
+    -39.5,
+    -345.0
+   ],
+   "size": [
+    79.0,
+    58.0
+   ],
+   "district": "waterfront"
+  },
+  {
+   "id": "B3_0_10",
+   "center": [
+    39.5,
+    -345.0
+   ],
+   "size": [
+    79.0,
+    58.0
+   ],
+   "district": "waterfront"
+  },
+  {
+   "id": "B3_3_00",
+   "center": [
+    -39.5,
+    161.8
+   ],
+   "size": [
+    79.0,
+    81.5
+   ],
+   "district": "core"
+  },
+  {
+   "id": "B3_3_01",
+   "center": [
+    -39.5,
+    243.2
+   ],
+   "size": [
+    79.0,
+    81.5
+   ],
+   "district": "core"
+  },
+  {
+   "id": "B3_3_10",
+   "center": [
+    39.5,
+    161.8
+   ],
+   "size": [
+    79.0,
+    81.5
+   ],
+   "district": "core"
+  },
+  {
+   "id": "B3_3_11",
+   "center": [
+    39.5,
+    243.2
+   ],
+   "size": [
+    79.0,
+    81.5
+   ],
+   "district": "core"
+  },
+  {
+   "id": "B3_5_00",
+   "center": [
+    -39.5,
+    575.0
+   ],
+   "size": [
+    79.0,
+    118.0
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B3_5_10",
+   "center": [
+    39.5,
+    575.0
+   ],
+   "size": [
+    79.0,
+    118.0
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B4_0_00",
+   "center": [
+    161.8,
+    -345.0
+   ],
+   "size": [
+    81.5,
+    58.0
+   ],
+   "district": "waterfront"
+  },
+  {
+   "id": "B4_0_10",
+   "center": [
+    243.2,
+    -345.0
+   ],
+   "size": [
+    81.5,
+    58.0
+   ],
+   "district": "waterfront"
+  },
+  {
+   "id": "B4_2_00",
+   "center": [
+    161.8,
+    -39.5
+   ],
+   "size": [
+    81.5,
+    79.0
+   ],
+   "district": "core"
+  },
+  {
+   "id": "B4_2_01",
+   "center": [
+    161.8,
+    39.5
+   ],
+   "size": [
+    81.5,
+    79.0
+   ],
+   "district": "core"
+  },
+  {
+   "id": "B4_2_10",
+   "center": [
+    243.2,
+    -39.5
+   ],
+   "size": [
+    81.5,
+    79.0
+   ],
+   "district": "core"
+  },
+  {
+   "id": "B4_2_11",
+   "center": [
+    243.2,
+    39.5
+   ],
+   "size": [
+    81.5,
+    79.0
+   ],
+   "district": "core"
+  },
+  {
+   "id": "B4_3_00",
+   "center": [
+    161.8,
+    161.8
+   ],
+   "size": [
+    81.5,
+    81.5
+   ],
+   "district": "core"
+  },
+  {
+   "id": "B4_3_01",
+   "center": [
+    161.8,
+    243.2
+   ],
+   "size": [
+    81.5,
+    81.5
+   ],
+   "district": "mid"
+  },
+  {
+   "id": "B4_3_10",
+   "center": [
+    243.2,
+    161.8
+   ],
+   "size": [
+    81.5,
+    81.5
+   ],
+   "district": "mid"
+  },
+  {
+   "id": "B4_3_11",
+   "center": [
+    243.2,
+    243.2
+   ],
+   "size": [
+    81.5,
+    81.5
+   ],
+   "district": "mid"
+  },
+  {
+   "id": "B4_4_00",
+   "center": [
+    161.8,
+    358.0
+   ],
+   "size": [
+    81.5,
+    84.0
+   ],
+   "district": "mid"
+  },
+  {
+   "id": "B4_4_01",
+   "center": [
+    161.8,
+    442.0
+   ],
+   "size": [
+    81.5,
+    84.0
+   ],
+   "district": "mid"
+  },
+  {
+   "id": "B4_4_10",
+   "center": [
+    243.2,
+    358.0
+   ],
+   "size": [
+    81.5,
+    84.0
+   ],
+   "district": "mid"
+  },
+  {
+   "id": "B4_4_11",
+   "center": [
+    243.2,
+    442.0
+   ],
+   "size": [
+    81.5,
+    84.0
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B4_5_00",
+   "center": [
+    161.8,
+    575.0
+   ],
+   "size": [
+    81.5,
+    118.0
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B4_5_10",
+   "center": [
+    243.2,
+    575.0
+   ],
+   "size": [
+    81.5,
+    118.0
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B5_0_00",
+   "center": [
+    358.0,
+    -345.0
+   ],
+   "size": [
+    84.0,
+    58.0
+   ],
+   "district": "waterfront"
+  },
+  {
+   "id": "B5_0_10",
+   "center": [
+    442.0,
+    -345.0
+   ],
+   "size": [
+    84.0,
+    58.0
+   ],
+   "district": "waterfront"
+  },
+  {
+   "id": "B5_1_00",
+   "center": [
+    358.0,
+    -243.2
+   ],
+   "size": [
+    84.0,
+    81.5
+   ],
+   "district": "mid"
+  },
+  {
+   "id": "B5_1_01",
+   "center": [
+    358.0,
+    -161.8
+   ],
+   "size": [
+    84.0,
+    81.5
+   ],
+   "district": "mid"
+  },
+  {
+   "id": "B5_1_10",
+   "center": [
+    442.0,
+    -243.2
+   ],
+   "size": [
+    84.0,
+    81.5
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B5_1_11",
+   "center": [
+    442.0,
+    -161.8
+   ],
+   "size": [
+    84.0,
+    81.5
+   ],
+   "district": "mid"
+  },
+  {
+   "id": "B5_3_00",
+   "center": [
+    358.0,
+    161.8
+   ],
+   "size": [
+    84.0,
+    81.5
+   ],
+   "district": "mid"
+  },
+  {
+   "id": "B5_3_01",
+   "center": [
+    358.0,
+    243.2
+   ],
+   "size": [
+    84.0,
+    81.5
+   ],
+   "district": "mid"
+  },
+  {
+   "id": "B5_3_10",
+   "center": [
+    442.0,
+    161.8
+   ],
+   "size": [
+    84.0,
+    81.5
+   ],
+   "district": "mid"
+  },
+  {
+   "id": "B5_3_11",
+   "center": [
+    442.0,
+    243.2
+   ],
+   "size": [
+    84.0,
+    81.5
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B5_5_00",
+   "center": [
+    358.0,
+    575.0
+   ],
+   "size": [
+    84.0,
+    118.0
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B5_5_10",
+   "center": [
+    442.0,
+    575.0
+   ],
+   "size": [
+    84.0,
+    118.0
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B6_0_00",
+   "center": [
+    575.0,
+    -345.0
+   ],
+   "size": [
+    118.0,
+    58.0
+   ],
+   "district": "waterfront"
+  },
+  {
+   "id": "B6_1_00",
+   "center": [
+    575.0,
+    -243.2
+   ],
+   "size": [
+    118.0,
+    81.5
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B6_1_01",
+   "center": [
+    575.0,
+    -161.8
+   ],
+   "size": [
+    118.0,
+    81.5
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B6_2_00",
+   "center": [
+    575.0,
+    -39.5
+   ],
+   "size": [
+    118.0,
+    79.0
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B6_2_01",
+   "center": [
+    575.0,
+    39.5
+   ],
+   "size": [
+    118.0,
+    79.0
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B6_3_00",
+   "center": [
+    575.0,
+    161.8
+   ],
+   "size": [
+    118.0,
+    81.5
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B6_3_01",
+   "center": [
+    575.0,
+    243.2
+   ],
+   "size": [
+    118.0,
+    81.5
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B6_4_00",
+   "center": [
+    575.0,
+    358.0
+   ],
+   "size": [
+    118.0,
+    84.0
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B6_4_01",
+   "center": [
+    575.0,
+    442.0
+   ],
+   "size": [
+    118.0,
+    84.0
+   ],
+   "district": "edge"
+  },
+  {
+   "id": "B6_5_00",
+   "center": [
+    575.0,
+    575.0
+   ],
+   "size": [
+    118.0,
+    118.0
+   ],
+   "district": "edge"
+  }
+ ],
+ "tower": {
+  "height_m": 484.0,
+  "roof_z": 404.0,
+  "floors": 101,
+  "base_width_m": 52.0,
+  "twist_deg": 28.0,
+  "lit_panes": 546,
+  "sky_gardens_z": [
+   108.0,
+   212.0,
+   308.0
+  ],
+  "belts_z": [
+   60.0,
+   160.0,
+   260.0,
+   356.0
+  ],
+  "garden_trees": 24,
+  "notch_scale": 0.85
+ },
+ "highways": [
+  {
+   "y_centre": 100.0,
+   "deck_top_city_m": 11.0,
+   "clear_height_m": 8.8,
+   "deck_width_m": 27.8,
+   "lanes_per_direction": 3,
+   "x_range": [
+    -920.0,
+    920.0
+   ],
+   "ramp_length_m": 280.0,
+   "max_grade_pct": 5.76,
+   "piers": 31,
+   "light_poles": 148,
+   "pier_spacing_m": 50.0,
+   "id": "HWY_EW_Y100",
+   "kind": "elevated_expressway"
+  }
+ ],
+ "buildings": [
+  {
+   "lot": "B0_0_00",
+   "type": "C2_Campus",
+   "x": -575.0,
+   "y": -345.0,
+   "rot_deg": 0
+  },
+  {
+   "lot": "B0_1_00",
+   "type": "R3_Terraced",
+   "x": -575.0,
+   "y": -243.2,
+   "rot_deg": 90
+  },
+  {
+   "lot": "B0_1_01",
+   "type": "R1_Slab",
+   "x": -575.0,
+   "y": -161.8,
+   "rot_deg": 0
+  },
+  {
+   "lot": "B0_2_00",
+   "type": "C2_Campus",
+   "x": -575.0,
+   "y": -39.5,
+   "rot_deg": 0
+  },
+  {
+   "lot": "B0_2_01",
+   "type": "C3_MixedUse",
+   "x": -575.0,
+   "y": 39.5,
+   "rot_deg": 0
+  },
+  {
+   "lot": "B0_3_00",
+   "type": "C1_Mall",
+   "x": -575.0,
+   "y": 161.8,
+   "rot_deg": 180
+  },
+  {
+   "lot": "B0_3_01",
+   "type": "R3_Terraced",
+   "x": -575.0,
+   "y": 243.2,
+   "rot_deg": 0
+  },
+  {
+   "lot": "B0_4_00",
+   "type": "R2_TwinCylinders",
+   "x": -575.0,
+   "y": 358.0,
+   "rot_deg": 270
+  },
+  {
+   "lot": "B0_4_01",
+   "type": "R1_Slab",
+   "x": -575.0,
+   "y": 442.0,
+   "rot_deg": 0
+  },
+  {
+   "lot": "B0_5_00",
+   "type": "R1_Slab",
+   "x": -575.0,
+   "y": 575.0,
+   "rot_deg": 180
+  },
+  {
+   "lot": "B1_0_00",
+   "type": "R3_Terraced",
+   "x": -442.0,
+   "y": -345.0,
+   "rot_deg": 180
+  },
+  {
+   "lot": "B1_1_00",
+   "type": "C3_MixedUse",
+   "x": -442.0,
+   "y": -243.2,
+   "rot_deg": 0
+  },
+  {
+   "lot": "B1_1_01",
+   "type": "R2_TwinCylinders",
+   "x": -442.0,
+   "y": -161.8,
+   "rot_deg": 180
+  },
+  {
+   "lot": "B1_3_00",
+   "type": "S3_Diagrid",
+   "x": -442.0,
+   "y": 161.8,
+   "rot_deg": 0
+  },
+  {
+   "lot": "B1_3_01",
+   "type": "R3_Terraced",
+   "x": -442.0,
+   "y": 243.2,
+   "rot_deg": 180
+  },
+  {
+   "lot": "B1_5_00",
+   "type": "R2_TwinCylinders",
+   "x": -442.0,
+   "y": 575.0,
+   "rot_deg": 180
+  },
+  {
+   "lot": "B1_0_10",
+   "type": "S4_TerraceStack",
+   "x": -358.0,
+   "y": -345.0,
+   "rot_deg": 180
+  },
+  {
+   "lot": "B1_1_10",
+   "type": "R1_Slab",
+   "x": -358.0,
+   "y": -243.2,
+   "rot_deg": 270
+  },
+  {
+   "lot": "B1_1_11",
+   "type": "S8_Crystal",
+   "x": -358.0,
+   "y": -161.8,
+   "rot_deg": 0
+  },
+  {
+   "lot": "B1_3_10",
+   "type": "S4_TerraceStack",
+   "x": -358.0,
+   "y": 161.8,
+   "rot_deg": 270
+  },
+  {
+   "lot": "B1_3_11",
+   "type": "S7_GatewayTwin",
+   "x": -358.0,
+   "y": 243.2,
+   "rot_deg": 270
+  },
+  {
+   "lot": "B1_5_10",
+   "type": "C1_Mall",
+   "x": -358.0,
+   "y": 575.0,
+   "rot_deg": 0
+  },
+  {
+   "lot": "B2_0_00",
+   "type": "R1_Slab",
+   "x": -243.2,
+   "y": -345.0,
+   "rot_deg": 180
+  },
+  {
+   "lot": "B2_2_00",
+   "type": "S4_TerraceStack",
+   "x": -243.2,
+   "y": -39.5,
+   "rot_deg": 0
+  },
+  {
+   "lot": "B2_2_01",
+   "type": "S3_Diagrid",
+   "x": -243.2,
+   "y": 39.5,
+   "rot_deg": 90
+  },
+  {
+   "lot": "B2_3_00",
+   "type": "S1_Helix",
+   "x": -243.2,
+   "y": 161.8,
+   "rot_deg": 90
+  },
+  {
+   "lot": "B2_3_01",
+   "type": "S5_Banded",
+   "x": -243.2,
+   "y": 243.2,
+   "rot_deg": 0
+  },
+  {
+   "lot": "B2_4_00",
+   "type": "C3_MixedUse",
+   "x": -243.2,
+   "y": 358.0,
+   "rot_deg": 0
+  },
+  {
+   "lot": "B2_4_01",
+   "type": "C2_Campus",
+   "x": -243.2,
+   "y": 442.0,
+   "rot_deg": 270
+  },
+  {
+   "lot": "B2_5_00",
+   "type": "R3_Terraced",
+   "x": -243.2,
+   "y": 575.0,
+   "rot_deg": 270
+  },
+  {
+   "lot": "B2_0_10",
+   "type": "R3_Terraced",
+   "x": -161.8,
+   "y": -345.0,
+   "rot_deg": 0
+  },
+  {
+   "lot": "B2_2_10",
+   "type": "S7_GatewayTwin",
+   "x": -161.8,
+   "y": -39.5,
+   "rot_deg": 270
+  },
+  {
+   "lot": "B2_2_11",
+   "type": "S1_Helix",
+   "x": -161.8,
+   "y": 39.5,
+   "rot_deg": 270
+  },
+  {
+   "lot": "B2_3_10",
+   "type": "S8_Crystal",
+   "x": -161.8,
+   "y": 161.8,
+   "rot_deg": 180
+  },
+  {
+   "lot": "B2_3_11",
+   "type": "S7_GatewayTwin",
+   "x": -161.8,
+   "y": 243.2,
+   "rot_deg": 90
+  },
+  {
+   "lot": "B2_4_10",
+   "type": "S8_Crystal",
+   "x": -161.8,
+   "y": 358.0,
+   "rot_deg": 180
+  },
+  {
+   "lot": "B2_4_11",
+   "type": "R2_TwinCylinders",
+   "x": -161.8,
+   "y": 442.0,
+   "rot_deg": 180
+  },
+  {
+   "lot": "B2_5_10",
+   "type": "R1_Slab",
+   "x": -161.8,
+   "y": 575.0,
+   "rot_deg": 0
+  },
+  {
+   "lot": "B3_0_00",
+   "type": "S4_TerraceStack",
+   "x": -39.5,
+   "y": -345.0,
+   "rot_deg": 0
+  },
+  {
+   "lot": "B3_3_00",
+   "type": "S5_Banded",
+   "x": -39.5,
+   "y": 161.8,
+   "rot_deg": 90
+  },
+  {
+   "lot": "B3_3_01",
+   "type": "S2_Prism",
+   "x": -39.5,
+   "y": 243.2,
+   "rot_deg": 270
+  },
+  {
+   "lot": "B3_5_00",
+   "type": "R1_Slab",
+   "x": -39.5,
+   "y": 575.0,
+   "rot_deg": 270
+  },
+  {
+   "lot": "B3_0_10",
+   "type": "C2_Campus",
+   "x": 39.5,
+   "y": -345.0,
+   "rot_deg": 0
+  },
+  {
+   "lot": "B3_3_10",
+   "type": "S6_Needle",
+   "x": 39.5,
+   "y": 161.8,
+   "rot_deg": 180
+  },
+  {
+   "lot": "B3_3_11",
+   "type": "S5_Banded",
+   "x": 39.5,
+   "y": 243.2,
+   "rot_deg": 270
+  },
+  {
+   "lot": "B3_5_10",
+   "type": "R3_Terraced",
+   "x": 39.5,
+   "y": 575.0,
+   "rot_deg": 270
+  },
+  {
+   "lot": "B4_0_00",
+   "type": "R1_Slab",
+   "x": 161.8,
+   "y": -345.0,
+   "rot_deg": 0
+  },
+  {
+   "lot": "B4_2_00",
+   "type": "S3_Diagrid",
+   "x": 161.8,
+   "y": -39.5,
+   "rot_deg": 180
+  },
+  {
+   "lot": "B4_2_01",
+   "type": "S6_Needle",
+   "x": 161.8,
+   "y": 39.5,
+   "rot_deg": 270
+  },
+  {
+   "lot": "B4_3_00",
+   "type": "S8_Crystal",
+   "x": 161.8,
+   "y": 161.8,
+   "rot_deg": 180
+  },
+  {
+   "lot": "B4_3_01",
+   "type": "S4_TerraceStack",
+   "x": 161.8,
+   "y": 243.2,
+   "rot_deg": 0
+  },
+  {
+   "lot": "B4_4_00",
+   "type": "R1_Slab",
+   "x": 161.8,
+   "y": 358.0,
+   "rot_deg": 90
+  },
+  {
+   "lot": "B4_4_01",
+   "type": "C3_MixedUse",
+   "x": 161.8,
+   "y": 442.0,
+   "rot_deg": 270
+  },
+  {
+   "lot": "B4_5_00",
+   "type": "R2_TwinCylinders",
+   "x": 161.8,
+   "y": 575.0,
+   "rot_deg": 90
+  },
+  {
+   "lot": "B4_0_10",
+   "type": "S4_TerraceStack",
+   "x": 243.2,
+   "y": -345.0,
+   "rot_deg": 0
+  },
+  {
+   "lot": "B4_2_10",
+   "type": "S1_Helix",
+   "x": 243.2,
+   "y": -39.5,
+   "rot_deg": 270
+  },
+  {
+   "lot": "B4_2_11",
+   "type": "S2_Prism",
+   "x": 243.2,
+   "y": 39.5,
+   "rot_deg": 0
+  },
+  {
+   "lot": "B4_3_10",
+   "type": "S3_Diagrid",
+   "x": 243.2,
+   "y": 161.8,
+   "rot_deg": 90
+  },
+  {
+   "lot": "B4_3_11",
+   "type": "S1_Helix",
+   "x": 243.2,
+   "y": 243.2,
+   "rot_deg": 90
+  },
+  {
+   "lot": "B4_4_10",
+   "type": "S5_Banded",
+   "x": 243.2,
+   "y": 358.0,
+   "rot_deg": 0
+  },
+  {
+   "lot": "B4_4_11",
+   "type": "R3_Terraced",
+   "x": 243.2,
+   "y": 442.0,
+   "rot_deg": 0
+  },
+  {
+   "lot": "B4_5_10",
+   "type": "C1_Mall",
+   "x": 243.2,
+   "y": 575.0,
+   "rot_deg": 180
+  },
+  {
+   "lot": "B5_0_00",
+   "type": "C2_Campus",
+   "x": 358.0,
+   "y": -345.0,
+   "rot_deg": 180
+  },
+  {
+   "lot": "B5_1_00",
+   "type": "S4_TerraceStack",
+   "x": 358.0,
+   "y": -243.2,
+   "rot_deg": 90
+  },
+  {
+   "lot": "B5_1_01",
+   "type": "S5_Banded",
+   "x": 358.0,
+   "y": -161.8,
+   "rot_deg": 270
+  },
+  {
+   "lot": "B5_3_00",
+   "type": "S7_GatewayTwin",
+   "x": 358.0,
+   "y": 161.8,
+   "rot_deg": 90
+  },
+  {
+   "lot": "B5_3_01",
+   "type": "R2_TwinCylinders",
+   "x": 358.0,
+   "y": 243.2,
+   "rot_deg": 180
+  },
+  {
+   "lot": "B5_5_00",
+   "type": "C3_MixedUse",
+   "x": 358.0,
+   "y": 575.0,
+   "rot_deg": 0
+  },
+  {
+   "lot": "B5_0_10",
+   "type": "R1_Slab",
+   "x": 442.0,
+   "y": -345.0,
+   "rot_deg": 180
+  },
+  {
+   "lot": "B5_1_10",
+   "type": "C2_Campus",
+   "x": 442.0,
+   "y": -243.2,
+   "rot_deg": 90
+  },
+  {
+   "lot": "B5_1_11",
+   "type": "R1_Slab",
+   "x": 442.0,
+   "y": -161.8,
+   "rot_deg": 90
+  },
+  {
+   "lot": "B5_3_10",
+   "type": "C3_MixedUse",
+   "x": 442.0,
+   "y": 161.8,
+   "rot_deg": 180
+  },
+  {
+   "lot": "B5_3_11",
+   "type": "R1_Slab",
+   "x": 442.0,
+   "y": 243.2,
+   "rot_deg": 270
+  },
+  {
+   "lot": "B5_5_10",
+   "type": "R3_Terraced",
+   "x": 442.0,
+   "y": 575.0,
+   "rot_deg": 0
+  },
+  {
+   "lot": "B6_0_00",
+   "type": "R3_Terraced",
+   "x": 575.0,
+   "y": -345.0,
+   "rot_deg": 180
+  },
+  {
+   "lot": "B6_1_00",
+   "type": "R1_Slab",
+   "x": 575.0,
+   "y": -243.2,
+   "rot_deg": 0
+  },
+  {
+   "lot": "B6_1_01",
+   "type": "R2_TwinCylinders",
+   "x": 575.0,
+   "y": -161.8,
+   "rot_deg": 0
+  },
+  {
+   "lot": "B6_2_00",
+   "type": "C2_Campus",
+   "x": 575.0,
+   "y": -39.5,
+   "rot_deg": 180
+  },
+  {
+   "lot": "B6_2_01",
+   "type": "C3_MixedUse",
+   "x": 575.0,
+   "y": 39.5,
+   "rot_deg": 180
+  },
+  {
+   "lot": "B6_3_00",
+   "type": "C1_Mall",
+   "x": 575.0,
+   "y": 161.8,
+   "rot_deg": 0
+  },
+  {
+   "lot": "B6_3_01",
+   "type": "R1_Slab",
+   "x": 575.0,
+   "y": 243.2,
+   "rot_deg": 0
+  },
+  {
+   "lot": "B6_4_00",
+   "type": "R3_Terraced",
+   "x": 575.0,
+   "y": 358.0,
+   "rot_deg": 270
+  },
+  {
+   "lot": "B6_4_01",
+   "type": "C3_MixedUse",
+   "x": 575.0,
+   "y": 442.0,
+   "rot_deg": 270
+  },
+  {
+   "lot": "B6_5_00",
+   "type": "R1_Slab",
+   "x": 575.0,
+   "y": 575.0,
+   "rot_deg": 90
+  }
+ ]
+}
