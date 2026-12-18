@@ -1,0 +1,55 @@
+# ---- Node / Vite (website/) ----
+node_modules/
+dist/
+.vite/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.eslintcache
+*.tsbuildinfo
+
+# ---- secrets / env ----
+.env
+.env.*
+!.env.example
+
+# ---- Python / Blender scripts ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+bpyenv/
+*.egg-info/
+
+# ---- Blender backups / autosaves ----
+*.blend1
+*.blend2
+*.blend@
+*.autosave
+blender_autosave*/
+
+# ---- generated renders / test output (re-create with scripts/validate_and_render.py, render_phase2.py) ----
+docs/screenshots/
+test-results/
+*.log
+
+# ---- old archived versions (kept outside git; keep tags/releases instead) ----
+archive/
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*~
+
+# ---- Large binaries ----
+# website/public/models/FutureCity_Complete.glb is needed to run the site, so it is tracked.
+# It is ~11 MB (meshopt-compressed): consider Git LFS if it grows:  git lfs track "*.glb"
+# The uncompressed export (exports/FutureCity_Complete.glb, ~34 MB) is a build artifact - regenerate with scripts/build_phase2.py:

@@ -7,6 +7,8 @@ import CityModel from './CityModel'
 import CameraRig from './CameraRig'
 import Post from './Post'
 import Vegetation from './Vegetation'
+import Shrubs from './Shrubs'
+import People from './People'
 import StreetFurniture from './StreetFurniture'
 import Backdrop from './Backdrop'
 import Traffic from './overlays/Traffic'
@@ -29,6 +31,8 @@ export default function CityCanvas() {
         <Atmosphere />
         <CityModel />
         <Vegetation />
+        <Shrubs />
+        <People />
         <StreetFurniture />
         <Backdrop />
         {mode !== 'environment' && <Traffic full={mode === 'traffic'} />}

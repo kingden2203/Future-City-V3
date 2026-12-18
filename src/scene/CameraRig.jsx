@@ -3,6 +3,8 @@ import { useThree } from '@react-three/fiber'
 import gsap from 'gsap'
 import { useCity } from '../store'
 
+gsap.ticker.lagSmoothing(0)   // camera flights stay strictly time-based even when frames are slow
+
 export const PRESETS = {
   aerial:  { pos: [-950, 420, 950], target: [0, 150, 0], label: 'Aerial' },
   skyline: { pos: [80, 60, 1000], target: [0, 175, 0], label: 'Skyline' },
@@ -27,10 +29,12 @@ export default function CameraRig() {
   const fly = (pos, target, dur = 3.2, onDone) => {
     if (!controls) return
     kill(); controls.enabled = false
-    tl.current = gsap.timeline({ onComplete: () => { controls.enabled = true; onDone && onDone() } })
-    tl.current.to(camera.position, { x: pos[0], y: pos[1], z: pos[2], duration: dur, ease: 'power3.inOut', onUpdate: () => controls.update() }, 0)
+    tl.current = gsap.timeline({ onUpdate: () => controls.update(), onComplete: () => { controls.update(); controls.enabled = true; onDone && onDone() } })
+    tl.current.to(camera.position, { x: pos[0], y: pos[1], z: pos[2], duration: dur, ease: 'power3.inOut' }, 0)
     tl.current.to(controls.target, { x: target[0], y: target[1], z: target[2], duration: dur, ease: 'power3.inOut' }, 0)
   }
+
+  useEffect(() => { window.__fly = (pos, target, dur = 2) => fly(pos, target, dur); window.__cam = camera })   // debug/testing handle
 
   // intro: slow drift over the water while the title screen is shown
   useEffect(() => {

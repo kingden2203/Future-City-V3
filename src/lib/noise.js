@@ -108,3 +108,62 @@ export function windowEmissive() {
   for (let y = 0; y < 16; y++) for (let x = 0; x < 8; x++) if (r() < 0.2) { g.fillStyle = `rgb(${200 + r() * 55},${150 + r() * 50},${90 + r() * 40})`; g.fillRect(x * 32 + 4, y * 16 + 3, 24, 10) }
   const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.wrapS = t.wrapT = THREE.RepeatWrapping; return t
 }
+
+/** Foliage atlas on a transparent background. kind: 'leaf' | 'conifer' | 'blossom' (hue = flower hue in degrees). */
+export function leafTexture(kind = 'leaf', hue = 340) {
+  const S = 256
+  const c = document.createElement('canvas'); c.width = c.height = S
+  const g = c.getContext('2d'); const r = mulberry(kind === 'leaf' ? 404 : kind === 'conifer' ? 505 : 606 + Math.round(hue))
+  g.clearRect(0, 0, S, S)
+  const nLeaf = kind === 'conifer' ? 190 : 150
+  for (let i = 0; i < nLeaf; i++) {
+    const x = 16 + r() * (S - 32), y = 16 + r() * (S - 32), a = r() * Math.PI * 2
+    const L = kind === 'conifer' ? 16 + r() * 14 : 15 + r() * 15, W = kind === 'conifer' ? 2.2 + r() * 2 : 6 + r() * 6
+    const h = kind === 'conifer' ? 140 + r() * 25 : 86 + r() * 30, l = kind === 'conifer' ? 14 + r() * 18 : 16 + r() * 28
+    g.save(); g.translate(x, y); g.rotate(a)
+    g.fillStyle = `hsl(${h},${kind === 'conifer' ? 34 + r() * 14 : 42 + r() * 20}%,${l}%)`
+    g.beginPath(); g.moveTo(-L / 2, 0); g.quadraticCurveTo(0, -W, L / 2, 0); g.quadraticCurveTo(0, W, -L / 2, 0); g.fill()
+    if (kind !== 'conifer') { g.strokeStyle = `hsla(${h},40%,${l + 14}%,0.55)`; g.lineWidth = 0.8; g.beginPath(); g.moveTo(-L / 2, 0); g.lineTo(L / 2, 0); g.stroke() }
+    g.restore()
+  }
+  if (kind === 'blossom') {
+    for (let i = 0; i < 95; i++) {
+      const x = 12 + r() * (S - 24), y = 12 + r() * (S - 24), rad = 3 + r() * 3.2
+      const white = r() < 0.2
+      g.fillStyle = white ? `hsl(${hue},30%,${90 + r() * 8}%)` : `hsl(${hue + (r() - 0.5) * 18},${62 + r() * 26}%,${58 + r() * 24}%)`
+      for (let k = 0; k < 5; k++) { const a = (k / 5) * Math.PI * 2 + r(); g.beginPath(); g.arc(x + Math.cos(a) * rad * 0.6, y + Math.sin(a) * rad * 0.6, rad * 0.62, 0, Math.PI * 2); g.fill() }
+      g.fillStyle = 'hsl(48,90%,60%)'; g.beginPath(); g.arc(x, y, rad * 0.3, 0, Math.PI * 2); g.fill()
+    }
+  }
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; t.generateMipmaps = true; return t
+}
+
+/** Per-pane normal map aligned with the 8x8 facade atlas: each pane tilts/bulges a little AND its frame is bevelled (glass sits recessed). */
+export function paneNormalTexture(resid = false) {
+  const S = 1024, N = 8, CS = S / N, r = mulberry(resid ? 91 : 88)
+  // glass rectangles inside a cell (fractions, canvas y down) - must match scripts/make_textures.py
+  const panes = resid ? [[0.0625, 0.52, 0.047, 0.672], [0.58, 0.9375, 0.047, 0.672]] : [[0.0625, 0.9375, 0.047, 0.711]]
+  const c = canvasFrom(S, (d) => {
+    const tilt = []; for (let i = 0; i < N * N * 2; i++) tilt.push([(r() - 0.5) * 0.24, (r() - 0.5) * 0.24, r() * 0.3])
+    for (let y = 0; y < S; y++) for (let x = 0; x < S; x++) {
+      const cx = Math.floor(x / CS), cy = Math.floor(y / CS)
+      const fx = (x % CS) / CS, fy = (y % CS) / CS
+      let nx = 0, ny = 0
+      panes.forEach((p, pi) => {
+        if (fx < p[0] - 0.012 || fx > p[1] + 0.012 || fy < p[2] - 0.012 || fy > p[3] + 0.012) return
+        const t = tilt[(cy * N + cx) * 2 + pi]
+        const pu = (fx - p[0]) / (p[1] - p[0]) - 0.5, pv = (fy - p[2]) / (p[3] - p[2]) - 0.5
+        const eL = pu + 0.5, eR = 0.5 - pu, eT = pv + 0.5, eB = 0.5 - pv, W = 0.09
+        const fl = Math.min(1, Math.min(eL, eR, eT, eB) * 12)
+        nx += (t[0] + pu * t[2]) * fl; ny += (t[1] + pv * t[2]) * fl
+        // bevel: frame edges slope into the recessed glass
+        if (eL < W) nx += (1 - eL / W) * 0.8; if (eR < W) nx -= (1 - eR / W) * 0.8
+        if (eT < W) ny -= (1 - eT / W) * 0.8; if (eB < W) ny += (1 - eB / W) * 0.8
+      })
+      const l = Math.hypot(nx, ny, 1); nx /= l; ny /= l
+      const i = (y * S + x) * 4
+      d[i] = (nx * 0.5 + 0.5) * 255; d[i + 1] = (ny * 0.5 + 0.5) * 255; d[i + 2] = (1 / l * 0.5 + 0.5) * 255; d[i + 3] = 255
+    }
+  })
+  const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.colorSpace = THREE.NoColorSpace; t.anisotropy = 8; return t
+}
